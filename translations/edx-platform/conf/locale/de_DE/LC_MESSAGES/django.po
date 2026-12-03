@@ -34839,6 +34839,14 @@ msgstr "FinishingX ist jetzt eine eingetragene Marke!"
 msgid "We are pleased to announce that the name FinishingX has been officially registered with the European Union Intellectual Property Office (EUIPO). The trademark was registered under registration number 018862478. This lays the foundation for positioning our offering professionally and recognizably in the long term, with a name that stands for quality and reliability."
 msgstr "Wir freuen uns, bekannt geben zu dürfen, dass der Name „FinishingX” beim Amt der Europäischen Union für geistiges Eigentum (EUIPO) offiziell registriert wurde. Die Marke wurde unter der Registrierungsnummer 018862478 eingetragen. Damit schaffen wir die Grundlage, unser Angebot langfristig professionell und wiedererkennbar zu positionieren – mit einem Namen, der für Qualität und Verlässlichkeit steht."
 
+#: News
+msgid "Cooperation with Universities"
+msgstr "Wissenschaftliche Zusammenarbeit"
+
+#: News
+msgid "To stay ahead of the competition, FinishingX is cooperating more closely with universities. In the past, Finishing has collaborated with JCU in the Czech Republic. In 2026, we worked on project together with ESAIP in France and OVGU in Germany."
+msgstr "Um der Konkurrenz einen Schritt voraus zu sein, arbeitet FinishingX enger mit Universitäten zusammen. In der Vergangenheit hat das Unternehmen bereits mit der JCU in Tschechien zusammengearbeitet. Im Jahr 2026 haben wir gemeinsam mit der ESAIP in Frankreich und der Otto-von-Guericke-Universität in Deutschland an einem Projekt zusammengearbeitet."
+
 #: QUMsult - Book call Form
 msgid "Request a free online presentation with QUMsult and FinishingX. We will get back to you with a proposal of dates and times."
 msgstr "Gerne nehmen wir uns die Zeit für eine kostenlose Vorstellung der QUMsult-EHS-Software in einem Webmeeting mit FinishingX und QUMsult. Wir werden Ihnen zeitnah einen Terminvorschlag zukommen lassen."
@@ -38450,5 +38458,4 @@ msgstr "Anzahl der Schulungen"
 #: Safety slides - landing  page
 msgid "After a brief registration process, you will be granted access to our tool."
 msgstr "Nach einem kurzen Registrierungsvorgang erhalten Sie Zugriff auf unser Tool."
-
 
