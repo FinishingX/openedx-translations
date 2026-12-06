@@ -15274,3 +15274,48 @@ msgstr "Keine Abteilung"
 msgctxt "training_compliance"
 msgid "Please enter a department name"
 msgstr "Bitte geben Sie einen Abteilungsnamen ein"
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "A learner who un-enrolled from an assigned training is enrolled again."
+msgstr "Wer sich selbst aus einer zugewiesenen Schulung ausgetragen hat, wird wieder eingeschrieben."
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "Checking the LMS for enrolments and new users."
+msgstr "Das LMS wird auf Einschreibungen und neue Benutzer geprüft."
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "Enrolments and un-enrolments made directly in the LMS, and new users, are taken over into the dashboard first. Your saved changes win over them."
+msgstr "Zuerst werden direkt im LMS vorgenommene Ein- und Austragungen sowie neue Benutzer in das Dashboard übernommen. Ihre gespeicherten Änderungen haben dabei Vorrang."
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "Every change in the curriculum (switches, workplaces, frequencies) is saved here immediately but is NOT sent to the LMS right away. Each sync works in both directions: enrolments, un-enrolments and new users made directly in the LMS are taken over into the dashboard, then the saved changes are sent to the LMS. The automatic sync runs once every 24 hours at night and also does the re-certification resets and the refresh of compliance data. “Sync with LMS now” runs as one queued background job – one job per site at a time, so the LMS is never overloaded."
+msgstr "Jede Änderung im Lehrplan (Schalter, Arbeitsplätze, Intervalle) wird hier sofort gespeichert, aber NICHT sofort an das LMS übertragen. Jede Synchronisierung arbeitet in beide Richtungen: Direkt im LMS vorgenommene Ein- und Austragungen sowie neue Benutzer werden in das Dashboard übernommen, danach werden die gespeicherten Änderungen an das LMS übertragen. Die automatische Synchronisierung läuft einmal alle 24 Stunden nachts und führt außerdem die Rezertifizierungs-Resets und die Aktualisierung der Compliance-Daten durch. „Jetzt mit LMS synchronisieren“ läuft als ein Hintergrundauftrag – pro Seite immer nur einer, damit das LMS nie überlastet wird."
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "From the LMS: %(on)s enrolment(s), %(off)s un-enrolment(s) taken over"
+msgstr "Aus dem LMS übernommen: %(on)s Einschreibung(en), %(off)s Austragung(en)"
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "Made in the LMS"
+msgstr "Im LMS vorgenommen"
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "Then the saved changes are sent to the LMS (enrol / un-enrol, frequency)."
+msgstr "Danach werden die gespeicherten Änderungen an das LMS übertragen (Ein-/Austragung, Intervall)."
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "There are no saved changes. The sync takes over what was changed directly in the LMS now instead of waiting for %(time)s."
+msgstr "Es gibt keine gespeicherten Änderungen. Die Synchronisierung übernimmt jetzt, was direkt im LMS geändert wurde, statt bis %(time)s zu warten."
+
+#: training_compliance (JavaScript)
+msgctxt "training_compliance"
+msgid "Un-enrolled by the learner – enrolled again"
+msgstr "Vom Lernenden ausgetragen – wieder eingeschrieben"

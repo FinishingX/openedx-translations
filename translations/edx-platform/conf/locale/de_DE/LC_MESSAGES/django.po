@@ -38459,3 +38459,22 @@ msgstr "Anzahl der Schulungen"
 msgid "After a brief registration process, you will be granted access to our tool."
 msgstr "Nach einem kurzen Registrierungsvorgang erhalten Sie Zugriff auf unser Tool."
 
+#: training_compliance (Python, Mako)
+msgctxt "training_compliance"
+msgid "<strong>Sync with LMS now</strong> runs the sync now as one queued background job. Only one sync per site can run at a time. While it runs, the button is disabled and a “Sync in progress” message is shown (also in the header on every page); you can keep working, and new changes go with the next sync."
+msgstr "<strong>Jetzt mit LMS synchronisieren</strong> startet die Synchronisierung sofort als einen Hintergrundauftrag in der Warteschlange. Pro Seite läuft immer nur eine Synchronisierung. Währenddessen ist die Schaltfläche deaktiviert und „Synchronisierung läuft“ wird angezeigt (auch in der Kopfzeile jeder Seite); Sie können weiterarbeiten, neue Änderungen werden mit der nächsten Synchronisierung übertragen."
+
+#: training_compliance (Python, Mako)
+msgctxt "training_compliance"
+msgid "A training enrolled in the LMS appears as an individual assignment, so removing a workplace never removes it. If a learner un-enrols themselves from an assigned training, the next sync enrols them again."
+msgstr "Eine im LMS vorgenommene Einschreibung erscheint als individuelle Zuweisung; das Entfernen eines Arbeitsplatzes entfernt sie daher nie. Trägt sich ein Lernender selbst aus einer zugewiesenen Schulung aus, wird er bei der nächsten Synchronisierung wieder eingeschrieben."
+
+#: training_compliance (Python, Mako)
+msgctxt "training_compliance"
+msgid "Each sync works in <strong>both directions</strong>. First, enrolments and un-enrolments made directly in the LMS (e.g. by an administrator) and new users are taken over into the dashboard; a training that was changed in the dashboard and not yet synced keeps the dashboard's value. Then the saved changes are sent to the LMS."
+msgstr "Jede Synchronisierung arbeitet in <strong>beide Richtungen</strong>. Zuerst werden Ein- und Austragungen, die direkt im LMS vorgenommen wurden (z. B. von einem Administrator), sowie neue Benutzer in das Dashboard übernommen; eine Schulung, die im Dashboard geändert und noch nicht synchronisiert wurde, behält den Wert aus dem Dashboard. Danach werden die gespeicherten Änderungen an das LMS übertragen."
+
+#: training_compliance (Python, Mako)
+msgctxt "training_compliance"
+msgid "New users are created by the platform administrator in the LMS. On a microsite, a new user appears here once their account belongs to this site."
+msgstr "Neue Benutzer legt der Plattform-Administrator im LMS an. Auf einer Microsite erscheint ein neuer Benutzer hier, sobald sein Konto dieser Seite zugeordnet ist."
