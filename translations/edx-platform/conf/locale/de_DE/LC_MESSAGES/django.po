@@ -31915,6 +31915,10 @@ msgstr "Hochwertige Unterweisungsvorlagen für Chemie- und Pharmaindustrie"
 msgid "KEY FEATURES"
 msgstr "IHRE VORTEILE"
 
+#: index - frontend
+msgid "Key Features"
+msgstr "Ihre Vorteile"
+
 #: about pages - frontend
 msgid "YOU WILL LEARN"
 msgstr "INHALTE"
