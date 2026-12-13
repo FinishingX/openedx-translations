@@ -38517,16 +38517,12 @@ msgid "With FinishingX, you can grow your core business efficiently, deliver hig
 msgstr "Mit dem Angebot von FinishingX können Sie Ihr Kerngeschäft effizient ausbauen, hochwertige Schulungen anbieten und sich auf das Wesentliche konzentrieren: Ihre Kunden und Ihr Expertenwissen."
 
 #: partner program
-msgid "Your benefits"
-msgstr "Ihre Vorteile"
-
-#: partner program
-msgid "Quality and legal certainty"
+msgid "Quality and regulatory compliance"
 msgstr "Qualität und Rechtssicherheit"
 
 #: partner program
-msgid "State-reviewed and ISO-certified online training"
-msgstr "Staatlich geprüfte und ISO-zertifizierte Online-Schulungen"
+msgid "German-government-approved and ISO-certified online training"
+msgstr "Staatlich zugelassene und ISO-zertifizierte Online-Schulungen"
 
 #: partner program
 msgid "A GDPR-compliant platform with enterprise-grade security standards"
@@ -38629,10 +38625,6 @@ msgid "Standard FinishingX products"
 msgstr "Standardisierte FinishingX-Produkte"
 
 #: partner program
-msgid "Revenue model"
-msgstr "Erlösmodell"
-
-#: partner program
 msgid "Commission-based: you receive a share of sales revenue."
 msgstr "Provisionsbasiert: Sie erhalten einen Anteil am Umsatz."
 
@@ -38661,14 +38653,6 @@ msgid "FinishingX is responsible for the quality of its training templates and s
 msgstr "FinishingX übernimmt die Verantwortung für die Qualität der Mustervorlagen und der Software. Der Endkunde und seine Vertreter passen die Vorlagen an die betrieblichen Gegebenheiten an. Die Gesamtverantwortung für die eingesetzten Schulungen liegt beim Endkunden. Grundlage sind die FinishingX-AGB und der Vertrag zwischen FinishingX und dem Partner."
 
 #: partner program
-msgid "Billing"
-msgstr "Abrechnung"
-
-#: partner program
-msgid "The end customer pays FinishingX, and FinishingX pays your commission."
-msgstr "Der Endkunde zahlt an FinishingX. FinishingX zahlt Ihnen die Provision aus."
-
-#: partner program
 msgid "Main contact and account administration"
 msgstr "Hauptansprechpartner und Kontoverwaltung"
 
@@ -38685,7 +38669,7 @@ msgid "The following options are available:"
 msgstr "Es gibt folgende Varianten:"
 
 #: partner program
-msgid "No custom branding: end customers register through our website."
+msgid "No custom branding: end customers log-in directly on our website."
 msgstr "Kein eigenes Branding: Endkunden melden sich über unsere Website an."
 
 #: partner program
@@ -38731,10 +38715,6 @@ msgstr "Eine eigene Domain ist möglich."
 #: partner program
 msgid "Integration with existing IT systems"
 msgstr "Integration in bestehende IT-Systeme"
-
-#: partner program
-msgid "Integration with existing systems, such as your website or EHS software, is very limited."
-msgstr "Die Integration in bestehende Systeme, etwa Ihre Website oder EHS-Software, ist stark eingeschränkt."
 
 #: partner program
 msgid "How to get started"
@@ -38861,13 +38841,17 @@ msgid "Explore SafetySlides"
 msgstr "SafetySlides entdecken"
 
 #: partner program
-msgid "Alternative: Reseller model"
-msgstr "Alternative: Reseller-Modell"
+msgid "Reseller model"
+msgstr "Reseller-Modell"
+
+#: partner program
+msgid "Your alternative to the referral model"
+msgstr "Ihre Alternative zum Vermittlungsmodell"
 
 
 #: partner program
-msgid "Get lower prices, offer training under your own brand and use your own contracts with customers. FinishingX handles the ZFU approval process."
-msgstr "Profitieren Sie von niedrigeren Preisen, bieten Sie Schulungen unter Ihrer eigenen Marke an und nutzen Sie eigene Verträge mit Ihren Kunden. FinishingX kümmert sich um die ZFU-Zulassung."
+msgid "The ideal solution for enterprise partners. Get lower prices, offer training under your own brand and use your own contracts with customers."
+msgstr "Die ideale Lösung für großunternehmen. Profitieren Sie von niedrigeren Preisen und bieten Sie Schulungen unter Ihrer eigenen Marke."
 
 #: partner program
 msgid "Request more information"
