@@ -38633,8 +38633,8 @@ msgid "End-customer pricing"
 msgstr "Endkundenpreise"
 
 #: partner program
-msgid "You influence end-customer pricing indirectly. You can bundle FinishingX training with your own services and set the final price for that bundle."
-msgstr "Sie steuern den Endkundenpreis indirekt. Sie können FinishingX-Schulungen mit eigenen Dienstleistungen bündeln und den Endpreis für dieses Paket selbst festlegen."
+msgid "You determine end-customer pricing. You can bundle FinishingX training with your own services and set the final price for that bundle."
+msgstr "Sie legen den Endkundenpreis fest. Sie können FinishingX-Schulungen mit eigenen Dienstleistungen bündeln und den Endpreis für dieses Paket selbst festlegen."
 
 #: partner program
 msgid "Contract with the end customer"
