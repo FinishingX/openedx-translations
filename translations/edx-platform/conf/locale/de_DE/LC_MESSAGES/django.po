@@ -38478,3 +38478,442 @@ msgstr "Jede Synchronisierung arbeitet in <strong>beide Richtungen</strong>. Zue
 msgctxt "training_compliance"
 msgid "New users are created by the platform administrator in the LMS. On a microsite, a new user appears here once their account belongs to this site."
 msgstr "Neue Benutzer legt der Plattform-Administrator im LMS an. Auf einer Microsite erscheint ein neuer Benutzer hier, sobald sein Konto dieser Seite zugeordnet ist."
+
+
+#: partner program
+msgid "Offer standard FinishingX online training through our commission-based referral model. See how the partnership works and request a free demo."
+msgstr "Vermitteln Sie standardisierte Online-Schulungen von FinishingX auf Provisionsbasis. Erfahren Sie, wie die Kooperationspartnerschaft funktioniert, und fragen Sie einen kostenlosen Demozugang an."
+
+#: partner program
+msgid "FinishingX Partnership – Referral Model (Vermittlungsmodell)"
+msgstr "FinishingX Kooperationspartnerschaft – Vermittlungsmodell"
+
+#: partner program
+msgid "Offer standard FinishingX products and earn a commission on sales."
+msgstr "Vermitteln Sie standardisierte FinishingX-Produkte und erhalten Sie eine Umsatzprovision."
+
+#: partner program
+msgid "Grow your training offer without building your own platform"
+msgstr "Erweitern Sie Ihr Schulungsangebot, ohne eine eigene Plattform aufzubauen"
+
+#: partner program
+msgid "Our online training courses are state-approved and ISO-certified."
+msgstr "Unsere Online-Schulungen sind staatlich zugelassen und ISO-zertifiziert."
+
+#: partner program
+msgid "Successful business owners know:"
+msgstr "Erfolgreiche Unternehmer wissen:"
+
+#: partner program
+msgid "“If you chase two hares at once, you catch neither.”"
+msgstr "„Wer zwei Hasen auf einmal jagt, fängt keinen.“"
+
+#: partner program
+msgid "That is why it makes little sense for consulting firms to build their own training platform and manage software development, data protection, AI tools and cybersecurity alongside their day-to-day work."
+msgstr "Genau deshalb ist es für Beratungsunternehmen wenig sinnvoll, eine eigene Schulungsplattform aufzubauen und sich neben dem Tagesgeschäft auch noch um Softwareentwicklung, Datenschutz, KI-Tools und Cybersicherheit zu kümmern."
+
+#: partner program
+msgid "With FinishingX, you can grow your core business efficiently, deliver high-quality training and focus on what matters most: your customers and your expertise."
+msgstr "Mit dem Angebot von FinishingX können Sie Ihr Kerngeschäft effizient ausbauen, hochwertige Schulungen anbieten und sich auf das Wesentliche konzentrieren: Ihre Kunden und Ihr Expertenwissen."
+
+#: partner program
+msgid "Your benefits"
+msgstr "Ihre Vorteile"
+
+#: partner program
+msgid "Quality and legal certainty"
+msgstr "Qualität und Rechtssicherheit"
+
+#: partner program
+msgid "State-reviewed and ISO-certified online training"
+msgstr "Staatlich geprüfte und ISO-zertifizierte Online-Schulungen"
+
+#: partner program
+msgid "A GDPR-compliant platform with enterprise-grade security standards"
+msgstr "DSGVO-konforme Plattform mit Sicherheitsstandards für Unternehmen"
+
+#: partner program
+msgid "Audit-ready documentation"
+msgstr "Auditsichere Dokumentation"
+
+#: partner program
+msgid "Reviewed processes and contract structures"
+msgstr "Geprüfte Prozesse und Vertragsstrukturen"
+
+#: partner program
+msgid "Cost efficiency"
+msgstr "Kosteneffizienz"
+
+#: partner program
+msgid "No ongoing costs when the platform is not in use"
+msgstr "Keine laufenden Kosten bei Nichtnutzung der Plattform"
+
+#: partner program
+msgid "Lower internal IT and content development costs"
+msgstr "Geringere interne Kosten für IT und die Entwicklung von Schulungsinhalten"
+
+#: partner program
+msgid "Set the prices for your own training and service bundles to suit your market strategy."
+msgstr "Sie legen die Preise für Ihre eigenen Schulungs- und Dienstleistungspakete fest – passend zu Ihrer Marktstrategie."
+
+#: partner program
+msgid "Full white-label branding is available at no extra cost where offered. See the referral model table below for the branding options under this model."
+msgstr "Vollständiges White-Label-Branding ist, sofern angeboten, ohne zusätzliche Kosten verfügbar. Die Branding-Optionen für das Vermittlungsmodell finden Sie in der folgenden Tabelle."
+
+#: partner program
+msgid "Occupational safety comes first"
+msgstr "Arbeitsschutz im Vordergrund"
+
+#: partner program
+msgid "Develop site-specific content efficiently."
+msgstr "Entwickeln Sie effizient betriebsspezifische Inhalte."
+
+#: partner program
+msgid "Combine training with consulting and other services to deliver more value to your customers."
+msgstr "Kombinieren Sie Schulungen mit Beratung und weiteren Dienstleistungen, um Ihren Kunden einen größeren Mehrwert zu bieten."
+
+#: partner program
+msgid "Scalability"
+msgstr "Skalierbarkeit"
+
+#: partner program
+msgid "Keep up with developments in data protection, AI tools, IT tools and cybersecurity without maintaining your own platform."
+msgstr "Bleiben Sie bei Datenschutz, KI-Tools, IT-Tools und Cybersicherheit auf dem Laufenden, ohne eine eigene Plattform betreiben zu müssen."
+
+#: partner program
+msgid "Offer more services to reach more customers and grow sales."
+msgstr "Erweitern Sie Ihr Leistungsangebot, um mehr Kunden zu erreichen und Ihren Umsatz zu steigern."
+
+#: partner program
+msgid "Adapt to new legal requirements in occupational safety and data protection."
+msgstr "Passen Sie sich an neue gesetzliche Anforderungen im Arbeitsschutz und Datenschutz an."
+
+#: partner program
+msgid "Professional support"
+msgstr "Professionelle Unterstützung"
+
+#: partner program
+msgid "A dedicated point of contact"
+msgstr "Persönlicher Ansprechpartner"
+
+#: partner program
+msgid "Sales and marketing support"
+msgstr "Unterstützung bei Vertrieb und Marketing"
+
+#: partner program
+msgid "Support with onboarding and implementation"
+msgstr "Begleitung bei Onboarding und Implementierung"
+
+#: partner program
+msgid "How the referral model works"
+msgstr "So funktioniert das Vermittlungsmodell"
+
+#: partner program
+msgid "You offer standard FinishingX products and earn a commission on sales. FinishingX contracts with and bills the end customer directly."
+msgstr "Sie vermitteln standardisierte FinishingX-Produkte und erhalten eine Umsatzprovision. FinishingX schließt den Vertrag direkt mit dem Endkunden und rechnet direkt mit ihm ab."
+
+#: partner program
+msgid "Feature"
+msgstr "Merkmal"
+
+#: partner program
+msgid "Referral model (Vermittlungsmodell)"
+msgstr "Vermittlungsmodell"
+
+#: partner program
+msgid "Product offering"
+msgstr "Produktgestaltung"
+
+#: partner program
+msgid "Standard FinishingX products"
+msgstr "Standardisierte FinishingX-Produkte"
+
+#: partner program
+msgid "Revenue model"
+msgstr "Erlösmodell"
+
+#: partner program
+msgid "Commission-based: you receive a share of sales revenue."
+msgstr "Provisionsbasiert: Sie erhalten einen Anteil am Umsatz."
+
+#: partner program
+msgid "End-customer pricing"
+msgstr "Endkundenpreise"
+
+#: partner program
+msgid "You influence end-customer pricing indirectly. You can bundle FinishingX training with your own services and set the final price for that bundle."
+msgstr "Sie steuern den Endkundenpreis indirekt. Sie können FinishingX-Schulungen mit eigenen Dienstleistungen bündeln und den Endpreis für dieses Paket selbst festlegen."
+
+#: partner program
+msgid "Contract with the end customer"
+msgstr "Vertrag mit dem Endkunden"
+
+#: partner program
+msgid "The end customer contracts directly with FinishingX."
+msgstr "Vertragspartner des Endkunden ist FinishingX."
+
+#: partner program
+msgid "Responsibility for training content"
+msgstr "Verantwortung für die Schulungsinhalte"
+
+#: partner program
+msgid "FinishingX is responsible for the quality of its training templates and software. The end customer and its representatives adapt the templates to their workplace, and the end customer retains overall responsibility for the training as used. These responsibilities are governed by the FinishingX terms and conditions and the agreement between FinishingX and the partner."
+msgstr "FinishingX übernimmt die Verantwortung für die Qualität der Mustervorlagen und der Software. Der Endkunde und seine Vertreter passen die Vorlagen an die betrieblichen Gegebenheiten an. Die Gesamtverantwortung für die eingesetzten Schulungen liegt beim Endkunden. Grundlage sind die FinishingX-AGB und der Vertrag zwischen FinishingX und dem Partner."
+
+#: partner program
+msgid "Billing"
+msgstr "Abrechnung"
+
+#: partner program
+msgid "The end customer pays FinishingX, and FinishingX pays your commission."
+msgstr "Der Endkunde zahlt an FinishingX. FinishingX zahlt Ihnen die Provision aus."
+
+#: partner program
+msgid "Main contact and account administration"
+msgstr "Hauptansprechpartner und Kontoverwaltung"
+
+#: partner program
+msgid "Either you or FinishingX can be the main point of contact for the end customer. Your company normally administers the end customer's account. If you prefer not to take on this role, FinishingX can do it for you."
+msgstr "Der Hauptansprechpartner für den Endkunden ist entweder Ihr Unternehmen oder FinishingX. In der Regel verwaltet Ihr Unternehmen das Endkundenkonto. Wenn Sie diese Rolle nicht übernehmen möchten, kann FinishingX die Verwaltung übernehmen."
+
+#: partner program
+msgid "Branding"
+msgstr "Branding"
+
+#: partner program
+msgid "The following options are available:"
+msgstr "Es gibt folgende Varianten:"
+
+#: partner program
+msgid "No custom branding: end customers register through our website."
+msgstr "Kein eigenes Branding: Endkunden melden sich über unsere Website an."
+
+#: partner program
+msgid "Co-branding: your brand and FinishingX appear together."
+msgstr "Co-Branding: Ihre Marke und FinishingX treten gemeinsam auf."
+
+#: partner program
+msgid "End-customer branding"
+msgstr "Endkunden-Branding"
+
+#: partner program
+msgid "Onboarding"
+msgstr "Onboarding"
+
+#: partner program
+msgid "Very little setup is required."
+msgstr "Sehr geringer Einrichtungsaufwand."
+
+#: partner program
+msgid "Contract complexity"
+msgstr "Vertragskomplexität"
+
+#: partner program
+msgid "Very low."
+msgstr "Sehr gering."
+
+#: partner program
+msgid "ZFU approval"
+msgstr "ZFU-Zulassung"
+
+#: partner program
+msgid "Through FinishingX."
+msgstr "Über FinishingX."
+
+#: partner program
+msgid "Custom domain"
+msgstr "Eigene Domain"
+
+#: partner program
+msgid "A custom domain is possible."
+msgstr "Eine eigene Domain ist möglich."
+
+#: partner program
+msgid "Integration with existing IT systems"
+msgstr "Integration in bestehende IT-Systeme"
+
+#: partner program
+msgid "Integration with existing systems, such as your website or EHS software, is very limited."
+msgstr "Die Integration in bestehende Systeme, etwa Ihre Website oder EHS-Software, ist stark eingeschränkt."
+
+#: partner program
+msgid "How to get started"
+msgstr "Empfohlener Einstieg in die Kooperationspartnerschaft"
+
+#: partner program
+msgid "For a quick and efficient start, we recommend the following steps."
+msgstr "Für einen schnellen und effizienten Start empfehlen wir folgendes Vorgehen."
+
+#: partner program
+msgid "Explore the platform"
+msgstr "Plattform kennenlernen"
+
+#: partner program
+msgid "Use your free demo access to get an overview of our content and features."
+msgstr "Nutzen Sie Ihren kostenfreien Demozugang und verschaffen Sie sich einen Überblick über unsere Inhalte und Funktionen."
+
+#: partner program
+msgid "We are happy to discuss any questions with you directly."
+msgstr "Offene Fragen klären wir gerne im direkten Austausch."
+
+#: partner program
+msgid "Run a pilot"
+msgstr "Pilotphase nutzen"
+
+#: partner program
+msgid "Choose a suitable pilot customer to gain hands-on experience."
+msgstr "Wählen Sie einen geeigneten Pilotkunden aus, um erste Erfahrungen zu sammeln."
+
+#: partner program
+msgid "Start with three months of free access for your pilot customer."
+msgstr "Starten Sie beim Pilotkunden mit einer dreimonatigen kostenfreien Nutzung."
+
+#: partner program
+msgid "Choose the right product"
+msgstr "Passendes Produkt wählen"
+
+#: partner program
+msgid "Choose a starter product that suits your target audience and the services you offer."
+msgstr "Wählen Sie ein Einstiegsprodukt, das zu Ihrer Zielgruppe und Ihrem Leistungsangebot passt."
+
+#: partner program
+msgid "If you want a straightforward way to get started, offer standard FinishingX products through the referral model."
+msgstr "Für einen unkomplizierten Einstieg können Sie standardisierte FinishingX-Produkte über das Vermittlungsmodell anbieten."
+
+#: partner program
+msgid "Build on the partnership"
+msgstr "Zusammenarbeit ausbauen"
+
+#: partner program
+msgid "Develop your offer with us. Share feedback, suggest improvements and recommend FinishingX to others."
+msgstr "Entwickeln Sie Ihr Angebot gemeinsam mit uns weiter. Geben Sie Feedback, bringen Sie Verbesserungsvorschläge ein und empfehlen Sie FinishingX weiter."
+
+#: partner program
+msgid "You can benefit from long-term pricing advantages when you recommend FinishingX."
+msgstr "Wenn Sie FinishingX weiterempfehlen, können Sie langfristig von Preisvorteilen profitieren."
+
+#: partner program
+msgid "Build your sales pipeline"
+msgstr "Vertrieb gezielt aufbauen"
+
+#: partner program
+msgid "You can offer your end customers three months of free access at any time."
+msgstr "Sie können Ihren Endkunden jederzeit eine dreimonatige kostenfreie Nutzung anbieten."
+
+#: partner program
+msgid "Use this offer to win new customers, run pilot projects and grow your business over time."
+msgstr "Nutzen Sie dieses Angebot zur Kundengewinnung, für Pilotprojekte und zum langfristigen Ausbau Ihres Geschäfts."
+
+#: partner program
+msgid "You still set the final price for bundles that include your own services."
+msgstr "Den Endpreis für Pakete mit Ihren eigenen Dienstleistungen legen Sie weiterhin selbst fest."
+
+#: partner program
+msgid "Introductory offers"
+msgstr "Günstige Einführungskonditionen"
+
+#: partner program
+msgid "For partners"
+msgstr "Angebot für Partner"
+
+#: partner program
+msgid "Free demo access"
+msgstr "Kostenloser Demozugang"
+
+#: partner program
+msgid "Three months of free access are available for up to 500 users."
+msgstr "Drei Monate kostenfreie Nutzung sind für bis zu 500 Nutzer möglich."
+
+#: partner program
+msgid "Reduced introductory prices are available in the first contract year. From the second contract year onwards, revenue-based pricing applies."
+msgstr "Im ersten Vertragsjahr gelten günstige Einführungspreise. Ab dem zweiten Vertragsjahr gilt das umsatzbasierte Preismodell."
+
+#: partner program
+msgid "For end customers"
+msgstr "Angebot für Endkunden"
+
+#: partner program
+msgid "Three months of free access."
+msgstr "Drei Monate kostenfreie Nutzung."
+
+#: partner program
+msgid "These offers do not affect your ability to set prices for bundles that include your own services."
+msgstr "Die Möglichkeit, Preise für Pakete mit eigenen Dienstleistungen festzulegen, bleibt von diesen Angeboten unberührt."
+
+#: partner program
+msgid "See our website for current offers."
+msgstr "Die aktuellen Angebote finden Sie auf unserer Website."
+
+#: partner program
+msgid "Request a free demo"
+msgstr "Kostenlosen Demozugang anfragen"
+
+#: partner program
+msgid "Get Safety-Slides-Basics for free"
+msgstr "Safety-Slides-Basics kostenlos erhalten"
+
+#: partner program
+msgid "Generate more than €500 in annual sales through your FinishingX partnership and receive Safety-Slides-Basics at no cost."
+msgstr "Wenn Sie im Rahmen Ihrer FinishingX-Partnerschaft mehr als 500 € Jahresumsatz erzielen, erhalten Sie Safety-Slides-Basics kostenlos."
+
+#: partner program
+msgid "Explore SafetySlides"
+msgstr "SafetySlides entdecken"
+
+#: partner program
+msgid "Alternative: Reseller model"
+msgstr "Alternative: Reseller-Modell"
+
+
+#: partner program
+msgid "Get lower prices, offer training under your own brand and use your own contracts with customers. FinishingX handles the ZFU approval process."
+msgstr "Profitieren Sie von niedrigeren Preisen, bieten Sie Schulungen unter Ihrer eigenen Marke an und nutzen Sie eigene Verträge mit Ihren Kunden. FinishingX kümmert sich um die ZFU-Zulassung."
+
+#: partner program
+msgid "Request more information"
+msgstr "Weitere Informationen auf Anfrage"
+
+
+#: partner program
+msgid "Who can become a partner?"
+msgstr "Wer kann Partner werden?"
+
+#: partner program
+msgid "The partnership is open to professional training providers, organisations and associations in regulated sectors. Expected annual sales are also taken into account."
+msgstr "Professionelle Schulungsanbieter, Organisationen und Verbände aus regulierten Bereichen können Partner werden. Auch die zu erwartenden Jahresumsätze werden berücksichtigt."
+
+#: partner program
+msgid "Can I set my own prices?"
+msgstr "Kann ich meine Preise selbst festlegen?"
+
+#: partner program
+msgid "Yes. In the referral model, you set the final customer price when you bundle our training with your own services."
+msgstr "Ja. Im Vermittlungsmodell legen Sie den Endkundenpreis selbst fest, wenn Sie unsere Schulungen mit eigenen Dienstleistungen bündeln."
+
+#: partner program
+msgid "Can I add my own content?"
+msgstr "Kann ich eigene Inhalte einbringen?"
+
+#: partner program
+msgid "Yes. You can integrate and market your own courses."
+msgstr "Ja, eigene Kurse können integriert und vermarktet werden."
+
+#: partner program
+msgid "Who has overall responsibility for the training?"
+msgstr "Wer übernimmt die Gesamtverantwortung für die Schulungen?"
+
+#: partner program
+msgid "We sell our courses as templates and ask customers to adapt them to their workplace. The end customer therefore retains overall responsibility for the training. FinishingX is responsible for the quality of its templates and software."
+msgstr "Wir verkaufen unsere Schulungen als Mustervorlagen und fordern die Kunden auf, diese betriebsspezifisch anzupassen. Somit liegt die Gesamtverantwortung beim Endkunden. FinishingX übernimmt die Verantwortung für die Qualität der Mustervorlagen und der Software."
+
+#: partner program
+msgid "Does every partner get a dedicated contact?"
+msgstr "Bekommt jeder Partner einen persönlichen Ansprechpartner?"
+
+#: partner program
+msgid "Yes. Customer satisfaction is a priority for us."
+msgstr "Ja! Die Kundenzufriedenheit hat bei uns einen großen Stellenwert."
+
+
+
+
