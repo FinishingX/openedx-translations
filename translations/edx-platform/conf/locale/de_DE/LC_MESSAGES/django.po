@@ -38902,6 +38902,11 @@ msgstr "Bekommt jeder Partner einen persönlichen Ansprechpartner?"
 msgid "Yes. Customer satisfaction is a priority for us."
 msgstr "Ja! Die Kundenzufriedenheit hat bei uns einen großen Stellenwert."
 
+#: partner program
+msgid "Become a Partner"
+msgstr "Partnerprogramm"
+
+
 
 
 
