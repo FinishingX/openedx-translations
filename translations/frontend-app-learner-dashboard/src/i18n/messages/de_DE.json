@@ -18,6 +18,8 @@
   "learner-dash.courseListFilters.sortTitle": "Titel (A-Z)",
   "learner-dash.courseListFilters.refine": "Filtern",
   "dashboard.mycourses": "Meine Kurse",
+  "dashboard.courseSearch.label": "Nach Kursname oder Kurs-ID suchen",
+  "dashboard.courseSearch.noResults": "Keine Kurse entsprechen Ihrer Suche.",
   "learner-dash.emailSettings.header": "Kurs-E-Mails erhalten?",
   "learner-dash.emailSettings.emailsOff": "Kurs-E-Mails sind deaktiviert",
   "learner-dash.emailSettings.emailsOn": "Kurs-E-Mails sind aktiviert",

@@ -1,5 +1,7 @@
 {
   "dashboard.mycourses": "Meine Kurse",
+  "dashboard.courseSearch.label": "Nach Kursname oder Kurs-ID suchen",
+  "dashboard.courseSearch.noResults": "Keine Kurse entsprechen Ihrer Suche.",
   "Dashboard.NoCoursesView.lookingForChallengePrompt": "Looking for a new challenge?",
   "Dashboard.NoCoursesView.exploreCoursesPrompt": "Explore our courses to add them to your dashboard.",
   "Dashboard.NoCoursesView.exploreCoursesButton": "Kursangebot erkunden",
